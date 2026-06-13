@@ -2,6 +2,7 @@
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Default is "World"
 =======
 # Default is World
@@ -12,6 +13,9 @@ name=${1:-"World"}
 echo "Hello, $name"
 =======
 source work/hello/lib/greeter.sh
+=======
+source lib/greeter.sh
+>>>>>>> 36b4f87 (Update hello.sh to source and use Greeter function)
 
 name="$1"
 if [ -z "$name" ]; then
@@ -19,4 +23,7 @@ if [ -z "$name" ]; then
 fi
 
 Greeter "$name"
+<<<<<<< HEAD
 >>>>>>> greet
+=======
+>>>>>>> 36b4f87 (Update hello.sh to source and use Greeter function)
