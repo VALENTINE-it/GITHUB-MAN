@@ -1,6 +1,6 @@
 #!/bin/bash
 
-source lib/greeter.sh
+source work/hello/lib/greeter.sh
 
 name="$1"
 if [ -z "$name" ]; then
