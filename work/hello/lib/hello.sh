@@ -3,6 +3,7 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Default is "World"
 =======
 # Default is World
@@ -16,6 +17,9 @@ source work/hello/lib/greeter.sh
 =======
 source lib/greeter.sh
 >>>>>>> 36b4f87 (Update hello.sh to source and use Greeter function)
+=======
+source work/hello/lib/greeter.sh
+>>>>>>> 1b241bf (Update hello.sh with different content)
 
 name="$1"
 if [ -z "$name" ]; then
